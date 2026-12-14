@@ -42,9 +42,9 @@ mcp = "twat_mcp:TwatMcpPlugin"
 When `twat` starts, it calls `importlib.metadata.entry_points(group="twat.plugins")`, loads `TwatMcpPlugin`, and delegates MCP lifecycle management to this plugin. The plugin:
 
 1. Reads MCP server configuration (stdio commands, SSE endpoints, or in-process SDK servers)
-2. Negotiates capabilities with each server using the MCP handshake
-3. Exposes discovered tools to connected AI clients
-4. Routes tool call requests and returns results
+1. Negotiates capabilities with each server using the MCP handshake
+1. Exposes discovered tools to connected AI clients
+1. Routes tool call requests and returns results
 
 ## Architecture
 
@@ -60,11 +60,11 @@ AI client (Claude Code, Cursor, …)
 
 ## Key components
 
-| File | Purpose |
-|------|---------|
-| `src/twat_mcp/__init__.py` | `TwatMcpPlugin` class; plugin entry point |
-| `src/twat_mcp/mcp_search.py` | Discovers and queries MCP tool servers |
-| `src/twat_mcp/__version__.py` | Version string (managed by `hatch-vcs`) |
+| File                          | Purpose                                   |
+| ----------------------------- | ----------------------------------------- |
+| `src/twat_mcp/__init__.py`    | `TwatMcpPlugin` class; plugin entry point |
+| `src/twat_mcp/mcp_search.py`  | Discovers and queries MCP tool servers    |
+| `src/twat_mcp/__version__.py` | Version string (managed by `hatch-vcs`)   |
 
 ## Development
 
