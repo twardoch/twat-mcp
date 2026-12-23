@@ -1,12 +1,10 @@
 # twat-mcp
 
-Placeholder plugin that reserves the `mcp` name in the [twat](https://pypi.org/project/twat/) collection.
-
-**It does not implement a [Model Context Protocol](https://modelcontextprotocol.io/) server or client yet.** Installing it gives you the plugin registration and two informational commands.
+This plugin reserves `twat mcp` and reports its version and status. It has no [Model Context Protocol](https://modelcontextprotocol.io/) server or client yet.
 
 ## Installation
 
-Requires Python 3.12 or later.
+Requires Python 3.12+ and [twat](https://pypi.org/project/twat/) 3.0.0+.
 
 ```bash
 uv pip install twat-mcp
@@ -18,11 +16,10 @@ uv pip install twat-mcp
 twat-mcp version    # installed version
 twat-mcp info       # name, version and status
 twat mcp info       # the same, through the twat dispatcher
+python -m twat_mcp info --help  # show help without running info
 ```
 
-`twat-mcp-version` and `twat-mcp-info` are shortcuts for the two verbs.
-
-From Python:
+`twat-mcp-version` and `twat-mcp-info` also work directly. Use full option names such as `--verbose` for tracebacks.
 
 ```python
 import twat

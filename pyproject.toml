@@ -15,7 +15,7 @@ classifiers = [
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: Implementation :: CPython",
 ]
-dependencies = ["fire>=0.6.0", "twat>=1.8.1"]
+dependencies = ["twat>=3.0.0"]
 
 [project.optional-dependencies]
 all = []
