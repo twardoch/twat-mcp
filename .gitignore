@@ -305,3 +305,12 @@ Thumbs.db
 _private
 VERSION.txt
 dist/
+.specstory/
+.cursor/
+.cursorrules
+.sisyphus/
+.omc/
+CLEANUP.txt
+REPO_CONTENT.txt
+llms.txt
+md.txt

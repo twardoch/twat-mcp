@@ -1,27 +1,20 @@
-"""twat-mcp: Model Context Protocol (MCP) plugin for the twat ecosystem.
+# this_file: src/twat_mcp/__init__.py
+"""Placeholder Model Context Protocol (MCP) plugin for twat.
 
-MCP (Model Context Protocol) is Anthropic's open standard for connecting AI
-models to external tools and data sources. An MCP server exposes callable
-tools; an MCP client (such as Claude Code or any AI assistant) discovers and
-invokes them.
-
-This plugin registers as a twat extension via the ``twat.plugins`` entry
-point, allowing twat to discover and expose MCP tool servers to compatible
-AI clients. Once installed, twat can act as an MCP host: it loads this plugin,
-which in turn manages connections to MCP servers defined in your configuration.
-
-Key components:
-- ``mcp_search.py``: discovers and queries MCP tool servers
-- Entry point: ``twat.plugins -> mcp = twat_mcp:TwatMcpPlugin``
-
-Dependencies: ``mcp[cli]>=1.2.1``, ``mcp-openapi-proxy``
+The package reserves the ``twat mcp`` plugin name. It does not yet provide an
+MCP server or client.
 """
 
 try:
-    from .__version__ import __version__  # type: ignore[import-not-found]
-except ImportError:  # pragma: no cover
-    # Package not installed, or version file not generated yet.
-    # Provide a fallback version or handle appropriately.
-    __version__ = "0.0.0.dev0+unknown"  # Placeholder version
+    from twat_mcp.__version__ import __version__
+except ImportError:  # source tree without a generated version file
+    __version__ = "0.0.0+unknown"
 
-__version__ = metadata.version(__name__)
+__all__ = ["__version__", "main"]
+
+
+def main() -> None:
+    """Run the command line interface. Called by ``twat mcp``."""
+    from twat_mcp.__main__ import main as cli_main  # noqa: PLC0415
+
+    cli_main()
