@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased]
+
+## [3.0.1] - 2026-12-24
+
+### Documentation
+
+- The code is the same as in the previous version.
+- `AGENTS.md` describes the layout, rules, checks and release of this package.
+- Finished and outdated entries are gone from the planning files.
+
 ## [3.0.0]
 
 ### Changed
